@@ -14,3 +14,4 @@ build/
 .prompt_template.py
 .design_architect.py
 .docs/
+.src/single_graph/servers/
