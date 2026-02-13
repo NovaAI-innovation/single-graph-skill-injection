@@ -1,0 +1,64 @@
+schema_version: 1
+doc_type: constraints_and_requirements
+
+meta:
+  generated_at: "" # RFC3339 UTC timestamp, e.g. 2026-02-13T03:36:50Z
+  repository:
+    name: ""        # from pyproject.toml project.name
+    version: ""     # from pyproject.toml project.version
+  workspace_root: "" # absolute path
+
+instructions:
+  style:
+    - Keep this brief but complete.
+    - Prefer lists and short sentences.
+    - Be explicit about assumptions and non-goals.
+  philosophy_alignment:
+    - Tie requirements to typed contracts (Pydantic models), explicit workflow stages (pydantic-graph), and controlled side effects.
+
+goal: "" # one sentence
+
+requirements:
+  functional:
+    - "" # capability the system must support
+  non_functional:
+    reliability: ""          # SLOs, failure modes, retries, idempotency expectations
+    latency_throughput: ""   # response time, batch sizes, concurrency
+    security_privacy: ""     # authn/authz, secrets, PII handling
+    observability: ""        # logging, tracing, metrics
+    determinism_testing: ""  # TestModel determinism, unit tests, golden tests, evals
+
+constraints:
+  language_runtime: ""      # e.g. ">=3.11"
+  core_frameworks:
+    - pydantic-ai
+    - pydantic-graph
+  safety_gates:
+    allow_shell_default: false
+    allow_write_default: false
+  shell_allowlist: []       # list[str]
+
+framework_philosophy_alignment:
+  typed_contracts:
+    - Inputs/outputs validated by Pydantic models
+    - Avoid ad-hoc dicts for cross-node/agent boundaries
+  explicit_workflow:
+    - Graph nodes represent stages (stateful, testable transitions)
+    - Conversation state is persistable and deterministic under TestModel
+  controlled_side_effects:
+    - Tool surfaces are constrained by specialist role
+    - Side effects are gated by Settings (shell/write) regardless of product intent
+
+repo_derived_notes:
+  key_paths: []   # list[str]
+  agent_roles: [] # list[str]
+  commands: []    # list[str]
+  testing: []     # list[str]
+  freeform: ""    # optional extra notes
+
+open_questions:
+  - "" # unresolved question blocking architecture/implementation
+
+appendices:
+  product_brief: "" # prompt-formatted brief (optional)
+

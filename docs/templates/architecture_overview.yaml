@@ -1,0 +1,86 @@
+schema_version: 1
+doc_type: architecture_overview
+
+meta:
+  generated_at: "" # RFC3339 UTC timestamp
+  repository:
+    name: ""
+    version: ""
+  workspace_root: ""
+
+inputs:
+  requirements_artifact: "" # embed or reference the constraints_and_requirements output used
+  product_brief: ""         # optional prompt-formatted brief
+  repo_notes: ""            # optional repo-derived notes
+
+instructions:
+  style:
+    - Make concrete, minimally sufficient choices (avoid shopping lists).
+    - Include candidates only when the decision is genuinely open.
+  completeness:
+    - Cover root-level artifacts and entrypoints.
+    - Cover integrations, runtime/deployment, and build environment.
+    - Tie decisions back to constraints and workflow philosophy (typed contracts + explicit stages).
+
+summary: "" # one paragraph
+
+root_level_artifacts:
+  - path: "README.md"
+    purpose: ""
+    owner: ""
+    notes: ""
+
+entrypoints:
+  - name: "single-graph"
+    command: "single-graph chat"
+    purpose: ""
+
+architecture:
+  frontend:
+    choice: ""     # e.g. "None (CLI only)" or "Next.js"
+    candidates: [] # list[str]
+    rationale: ""
+  backend:
+    choice: ""     # e.g. "Python CLI + optional MCP server"
+    candidates: []
+    rationale: ""
+  database_storage:
+    choice: ""     # e.g. "Local JSON state files under .single_graph"
+    candidates: []
+    rationale: ""
+
+  middleware_cross_cutting:
+    - "" # auth, caching, queue, rate-limits, validation, etc.
+
+  integrations:
+    - name: ""
+      purpose: ""
+      direction: "" # optional, e.g. "inbound webhooks", "outbound API"
+
+  runtime_deployment:
+    - "" # local, docker, serverless, k8s, etc.
+
+  build_environment:
+    - "" # CI, lint, tests, packaging
+
+data_flows:
+  - "" # "User -> graph -> PM -> Architect -> files specialist -> writes artifact"
+
+code_boundaries:
+  key_modules:
+    - "" # module boundaries aligned with PydanticAI/pydantic-graph
+  typed_contracts:
+    - "" # Pydantic models that should exist (state, tool IO, outputs)
+  workflow_stages:
+    - "" # graph nodes/stages that should exist
+
+constraint_mapping:
+  - constraint: ""
+    architecture_response: ""
+
+risks:
+  - "" # risk + mitigation
+
+open_questions:
+  - ""
+

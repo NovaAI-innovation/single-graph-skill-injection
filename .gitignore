@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+.env
+.env.*
+
+# Local agent state
+.single_graph/
+.product_manager.py
+.prompt_template.py
+.design_architect.py
+.docs/

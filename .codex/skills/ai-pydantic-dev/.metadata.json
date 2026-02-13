@@ -1,0 +1,20 @@
+{
+  "source_url": "http://ai.pydantic.dev/llms.txt",
+  "domain": "ai-pydantic-dev",
+  "entry_count": 130,
+  "sections": [
+    "Introduction",
+    "Concepts documentation",
+    "Models",
+    "Graphs",
+    "API Reference",
+    "Evals",
+    "Durable Execution",
+    "MCP",
+    "UI Event Streams",
+    "Optional",
+    "Examples"
+  ],
+  "generated_at": "2026-02-05T18:33:49.279674600Z",
+  "generator_version": "1.0.0"
+}

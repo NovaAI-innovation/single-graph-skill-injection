@@ -1,0 +1,46 @@
+PROCESS FLOW (AGENTS)
+
+  +-------------------------+      +--------------------------+
+  | Product Manager (PM)    | ---> | Design Architect (ARCH)  |
+  | Requirements +          |      | System architecture +    |
+  | constraints capture     |      | root-level artifacts     |
+  +-------------------------+      +--------------------------+
+                                          |
+                                          v
+  +--------------------------------------------------------------------+
+  | Design Specialists (parallel)                                      |
+  |                                                                    |
+  |   +----------------------+   +----------------------+   +----------------------+
+  |   | Frontend Designer    |   | Backend Designer     |   | Integrations/MW      |
+  |   | UX, UI, flows        |   | APIs, services       |   | external systems,    |
+  |   +----------------------+   +----------------------+   | middleware concerns  |
+  |                                                        +----------------------+
+  +--------------------------------------------------------------------+
+                                          |
+                                          v
+  +--------------------------------------------------------------------+
+  | Implementation Specialists (parallel)                               |
+  |                                                                    |
+  |   +----------------------+   +----------------------+   +----------------------+
+  |   | Frontend Engineer    |   | Backend Engineer     |   | Integrations Engineer|
+  |   | UI implementation    |   | core logic + tools   |   | adapters + middleware|
+  |   +----------------------+   +----------------------+   +----------------------+
+  +--------------------------------------------------------------------+
+                                          |
+                                          v
+  +-------------------------+      +-------------------------+
+  | Data Engineer           | ---> | Code Quality            |
+  | schemas + pipelines     |      | static analysis + lint  |
+  +-------------------------+      +-------------------------+
+                                          |
+                                          v
+  +-------------------------+      +-------------------------+      +-------------------------+
+  | Testing Specialist      | ---> | Security + Resilience   | ---> | Observability           |
+  | unit + integration +    |      | error handling +        |      | logs + metrics + traces |
+  | e2e                     |      | recovery strategy       |      +-------------------------+
+  +-------------------------+                   |
+                                                v
+                                      +-------------------------+
+                                      | Deployment Engineer     |
+                                      | build + release         |
+                                      +-------------------------+
